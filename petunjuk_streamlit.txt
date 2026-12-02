@@ -1,0 +1,57 @@
+PETUNJUK APLIKASI PENENTU NILAI AKHIR MAHASISWA (STREAMLIT)
+=============================================================
+
+1. FILE
+- aplikasi_nilai_streamlit.py : file program aplikasi.
+- petunjuk_streamlit.txt      : petunjuk penggunaan.
+
+2. DESKRIPSI
+Aplikasi ini menghitung nilai akhir mahasiswa berdasarkan empat komponen:
+absensi, tugas, UTS, dan UAS. Hasilnya menampilkan nilai akhir, grade
+huruf, serta rincian nilai terbobot.
+
+3. BOBOT PENILAIAN
+- Absensi : 10%
+- Tugas   : 20%
+- UTS     : 30%
+- UAS     : 40%
+Total     : 100%
+
+Rumus:
+Nilai Akhir = (Absensi x 0,10) + (Tugas x 0,20)
+            + (UTS x 0,30) + (UAS x 0,40)
+
+4. KRITERIA GRADE
+- A : 85 sampai 100
+- B : 75 sampai kurang dari 85
+- C : 65 sampai kurang dari 75
+- D : 50 sampai kurang dari 65
+- E : di bawah 50
+
+5. PERSIAPAN
+Pastikan Python sudah terpasang. Buka Terminal atau Command Prompt,
+kemudian instal Streamlit dengan perintah:
+
+pip install streamlit
+
+6. CARA MENJALANKAN
+a. Simpan kedua file dalam satu folder.
+b. Buka Terminal atau Command Prompt.
+c. Masuk ke folder tempat file disimpan menggunakan perintah cd.
+d. Jalankan perintah berikut:
+
+   streamlit run aplikasi_nilai_streamlit.py
+
+e. Browser akan terbuka dan menampilkan aplikasi.
+   Jika tidak terbuka otomatis, salin alamat lokal yang muncul di terminal
+   (biasanya http://localhost:8501) ke browser.
+
+7. CARA MENGGUNAKAN
+a. Isi nama mahasiswa dan NIM.
+b. Masukkan nilai absensi, tugas, UTS, dan UAS (0 sampai 100).
+c. Klik tombol "Hitung Nilai Akhir".
+d. Hasil nilai akhir, grade huruf, dan rincian perhitungan akan ditampilkan.
+
+8. CATATAN
+Bobot penilaian dan batas grade pada aplikasi merupakan contoh. Sesuaikan
+dengan ketentuan dosen atau kampus jika berbeda.
